@@ -69,6 +69,8 @@ CONTRIBUTING.md first.
 * [Flow Launcher](https://www.flowlauncher.com/) - Quick file search and app launcher for Windows with extensible plugin, web search, and system command workflows. [`MIT`][MIT]
 * [LatchLayout](https://github.com/stanczykwyatt/latchlayout) - Configurable hold-trigger workspace launcher for apps, browser profiles, URLs, and display layouts on Windows 11 (preview). [`MIT`][MIT]
 
+* [Monitorian](https://github.com/emoacht/Monitorian) - Windows desktop tool to adjust the brightness of multiple monitors, including external displays via DDC/CI, from the system tray. [`MIT`][MIT]
+
 * [RControlPanel](https://github.com/katahiromz/RControlPanel) - Independent ReactOS Control Panel. [GPL-2.0-only]
 
 * [RingPocket](https://github.com/MaximusStalsky/RingPocket) - Groups desktop shortcuts into radial menus on Windows 11. Hold a group, slide to a shortcut and release to launch it. [`GPL-3.0-only`][GPL-3.0-only]
