@@ -71,6 +71,8 @@ CONTRIBUTING.md first.
 
 * [RControlPanel](https://github.com/katahiromz/RControlPanel) - Independent ReactOS Control Panel. [GPL-2.0-only]
 
+* [RingPocket](https://github.com/MaximusStalsky/RingPocket) - Groups desktop shortcuts into radial menus on Windows 11. Hold a group, slide to a shortcut and release to launch it. [`GPL-3.0-only`][GPL-3.0-only]
+
 * [Rufus](https://rufus.ie/) - Native Windows utility to format and create bootable USB flash drives from ISOs, disk images, and live Linux distributions. [`GPL-3.0-or-later`][GPL-3.0-or-later]
 
 * [Winmerge](https://winmerge.org/?lang=en) - WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle. [GPL-2.0-or-later]
