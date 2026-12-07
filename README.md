@@ -28,6 +28,7 @@ CONTRIBUTING.md first.
 * [Akelpad](https://akelpad.sourceforge.net/en/download.php) - It is is an open source editor for plain text. It is designed to be a small and fast. [LICENCE NOT CLEAR HELP WANTED]
 
 * [Koru](https://github.com/koruworks/mono) - Local-first desktop workspace for notes, documents and files, written in Rust. Native Windows x86-64 build (also available for macOS on Apple silicon); imports Evernote, Notion, OneNote and Markdown. [`MPL-2.0`][MPL-2.0]
+* [Knovum](https://github.com/madebyzan/knovum) - Local-first AI knowledge workspace on an infinite canvas; Windows x64 and macOS builds, on-device transcription (whisper.cpp) and OCR (PP-OCR), hybrid keyword and vector search, answers that cite the paragraph or timestamp they came from, and a loopback MCP server with 11 tools. [MIT][MIT]
 
 * [Metapad](https://github.com/alexd/metapad) - Metapad: fast, tiny and powerful Windows notepad replacement.  [GPL-3.0-only]
 
