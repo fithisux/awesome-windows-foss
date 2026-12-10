@@ -63,6 +63,7 @@ CONTRIBUTING.md first.
 * [Awayra](https://awayra.github.io/AWAYRA-WPF/) - Windows break reminder with separate eye and movement timers, optional sounds, and idle-aware scheduling. [`GPL-3.0-only`][GPL-3.0-only]
 * [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) - Bulk software uninstaller for Windows that detects and removes orphaned leftovers, Windows Store apps, and broken installers cleanly. [`Apache-2.0`][Apache-2.0]
 * [Caffeine for Windows](https://caffeine-win.vercel.app) - Tray timer that keeps the PC awake with 5-60 minute presets or an indefinite hold, with auto-reset on activity and reactivation after wake. [`MIT`][MIT]
+* [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with two-letter screen grids, Vi-style H/J/K/L movement and low-level OS hooks. Windows primary, Linux and macOS experimental. [`MIT OR Apache-2.0`][MIT OR Apache-2.0]
 * [Codex Quota Overlay](https://cpys.github.io/codex-quota-overlay/) - Windows desktop overlay and local quota dashboard for Codex, with read-only rate-limit, pace, forecast, history, and activity views. [`MIT`][MIT]
 
 * [Driver Readiness Inspector](https://github.com/titanfyre/Driver-Readiness-Inspector) - Read-only native Windows driver diagnostics with PnP problem codes, service/filter configuration, cached embedded-signature evidence and local HTML/JSON reports; no added driver. [`MIT`][MIT]
@@ -202,6 +203,7 @@ Windows. [BSD-2-Clause]
 [GPL-3.0-only]: https://spdx.org/licenses/GPL-3.0-only.html
 [GPL-3.0-or-later]: https://spdx.org/licenses/GPL-3.0-or-later.html
 [MIT]: https://spdx.org/licenses/MIT.html
+[MIT OR Apache-2.0]: https://github.com/smresponsibilities/clickless#license--attribution
 [MPL-2.0]: https://spdx.org/licenses/MPL-2.0.html
 [MS-PL]: https://spdx.org/licenses/MS-PL.html
 [BSD-3-Clause-Modification]:  https://spdx.org/licenses/BSD-3-Clause-Modification.html
