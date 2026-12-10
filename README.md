@@ -71,6 +71,7 @@ CONTRIBUTING.md first.
 * [EarTrumpet](https://eartrumpet.app/) - Volume control app for Windows with per-application volume sliders, device routing, and default audio device switching. [`MIT`][MIT]
 * [Flow Launcher](https://www.flowlauncher.com/) - Quick file search and app launcher for Windows with extensible plugin, web search, and system command workflows. [`MIT`][MIT]
 * [LatchLayout](https://github.com/stanczykwyatt/latchlayout) - Configurable hold-trigger workspace launcher for apps, browser profiles, URLs, and display layouts on Windows 11 (preview). [`MIT`][MIT]
+* [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/) - Turns the laptop panel truly off, backlight and all, while the machine keeps running at full speed, so long jobs are not interrupted; any key wakes it without locking the screen. [`MIT`][MIT]
 
 * [Monitorian](https://github.com/emoacht/Monitorian) - Windows desktop tool to adjust the brightness of multiple monitors, including external displays via DDC/CI, from the system tray. [`MIT`][MIT]
 
