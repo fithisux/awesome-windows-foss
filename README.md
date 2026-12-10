@@ -80,6 +80,7 @@ CONTRIBUTING.md first.
 * [RingPocket](https://github.com/MaximusStalsky/RingPocket) - Groups desktop shortcuts into radial menus on Windows 11. Hold a group, slide to a shortcut and release to launch it. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [Rufus](https://rufus.ie/) - Native Windows utility to format and create bootable USB flash drives from ISOs, disk images, and live Linux distributions. [`GPL-3.0-or-later`][GPL-3.0-or-later]
+* [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Free open-source Windows per-app audio routing tool (v2.02) with a visual routing canvas, per-route volume 1%-300%, Windows Link for two PCs on a LAN, and Bluetooth A2DP reception. Lite is the computer-audio version. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [System Informer](https://systeminformer.com/) - Native Windows system monitor, process viewer, and resource diagnostics tool with service, handle, and network inspection. [`MIT`][MIT]
 
