@@ -80,10 +80,13 @@ CONTRIBUTING.md first.
 * [RingPocket](https://github.com/MaximusStalsky/RingPocket) - Groups desktop shortcuts into radial menus on Windows 11. Hold a group, slide to a shortcut and release to launch it. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [Rufus](https://rufus.ie/) - Native Windows utility to format and create bootable USB flash drives from ISOs, disk images, and live Linux distributions. [`GPL-3.0-or-later`][GPL-3.0-or-later]
+* [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Free open-source Windows per-app audio routing tool (v2.02) with a visual routing canvas, per-route volume 1%-300%, Windows Link for two PCs on a LAN, and Bluetooth A2DP reception. Lite is the computer-audio version. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [System Informer](https://systeminformer.com/) - Native Windows system monitor, process viewer, and resource diagnostics tool with service, handle, and network inspection. [`MIT`][MIT]
 
-* [WinDirStat](https://windirstat.net/) - Native Windows disk usage statistics viewer and cleanup tool displaying folder trees, extension lists, and a treemap of drive space. [`GPL-3.0-only`][GPL-3.0-only]
+* [WinDirStat](https://windirstat.net/) - Native Windows disk usage statistics viewer and cleanup tool displaying folder trees, extension lists, and a treemap of drive space. [`GPL-3.0-only`][GPL-3.0-
+*
+* only]
 
 * [Winmerge](https://winmerge.org/?lang=en) - WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle. [GPL-2.0-or-later]
 
