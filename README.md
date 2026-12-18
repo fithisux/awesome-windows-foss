@@ -76,6 +76,8 @@ CONTRIBUTING.md first.
 
 * [Monitorian](https://github.com/emoacht/Monitorian) - Windows desktop tool to adjust the brightness of multiple monitors, including external displays via DDC/CI, from the system tray. [`MIT`][MIT]
 
+* [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) - Process and system monitor for Windows 10 and 11 with a WinUI 3 interface on a C++20 core: processes, services, users, startup items, open TCP ports and a 30-day history of CPU and memory. [`MIT`][MIT]
+
 * [RControlPanel](https://github.com/katahiromz/RControlPanel) - Independent ReactOS Control Panel. [GPL-2.0-only]
 
 * [RingPocket](https://github.com/MaximusStalsky/RingPocket) - Groups desktop shortcuts into radial menus on Windows 11. Hold a group, slide to a shortcut and release to launch it. [`GPL-3.0-only`][GPL-3.0-only]
@@ -128,6 +130,8 @@ CONTRIBUTING.md first.
 
 * [Browser Control SDK](https://github.com/TitanCSA/Browser-Control-SDK) - Native Windows browser with local SDK/MCP automation, persistent profiles and structured page observations; requires Microsoft WebView2 Runtime. [`MIT`][MIT]
 
+* [NetWatch](https://github.com/nks-hub/netwatch) - Portable console tool (.NET Framework 4.8, no install, no admin rights) that pings the NIC, router, internet and VPN tunnel side by side to show where latency comes from, with traceroute and VPN detection. [`MIT`][MIT]
+
 * [RsNetMon](https://www.easycode.cat/English/Sources.htm) - Network monitor showing the TCP/UDP ports. *Source available*
 
 * [FFFTP](https://github.com/ffftp/ffftp) - A F**** Fast FTP client. [BSD-2-Clause]
@@ -159,6 +163,8 @@ CONTRIBUTING.md first.
 * [MPC-BE](https://sourceforge.net/projects/mpcbe/) - BE is a free and open source audio and video player for Windows. [GPL-3.0-only]
 
 * [MPC-HC](https://mpc-hc.org/) - An extremely light-weight, open source media player for Windows. [GPL-3.0-only]
+
+* [NKS AudioLink](https://github.com/nks-hub/nks-audiolink) - Streams audio from a Windows PC (WASAPI capture of a playback device, one application or an input) to a Linux ALSA sound card over UDP on a LAN; WPF app, CLI and a systemd receiver, currently a release candidate. [`MIT`][MIT]
 
 * [OpenMT](https://github.com/OpenMPT/openmpt/) - OpenMPT is a powerful audio application that makes writing music fun, easy and efficient. [BSD-3-Clause-Modification]
 
