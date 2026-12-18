@@ -201,6 +201,7 @@ Windows. [BSD-2-Clause]
 
 * A treasure of modding utilities. No need to replicate here. See [there](https://www.romhacking.net/?page=utilities).
 * A suggestion by another user, contains freeware. See [there](https://abreojosensamblador.epizy.com/?Tarea=6&SubTarea=0&Lang=1&i=2)
+* A cross-platform list of open-source everyday apps, Windows included, each with its licence. See [there](https://github.com/open-lists/awesome-open-source-apps)
 
 
 [GPL-2.0-only]: https://spdx.org/licenses/GPL-2.0-only.html
