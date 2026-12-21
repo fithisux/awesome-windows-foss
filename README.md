@@ -62,6 +62,7 @@ CONTRIBUTING.md first.
 * [AutoHotkey](https://www.autohotkey.com/) - Windows scripting language for desktop automation, custom hotkeys, hotstrings, and GUI/window macros. [`GPL-2.0-or-later`][GPL-2.0-or-later]
 
 * [Awayra](https://awayra.github.io/AWAYRA-WPF/) - Windows break reminder with separate eye and movement timers, optional sounds, and idle-aware scheduling. [`GPL-3.0-only`][GPL-3.0-only]
+* [BatteryHub](https://bigtiger12688.github.io/BatteryHub/) - Windows tray utility that tracks battery levels for Bluetooth and compatible 2.4 GHz peripherals. [`GPL-3.0-or-later`][GPL-3.0-or-later]
 * [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) - Bulk software uninstaller for Windows that detects and removes orphaned leftovers, Windows Store apps, and broken installers cleanly. [`Apache-2.0`][Apache-2.0]
 * [Caffeine for Windows](https://caffeine-win.vercel.app) - Tray timer that keeps the PC awake with 5-60 minute presets or an indefinite hold, with auto-reset on activity and reactivation after wake. [`MIT`][MIT]
 * [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with two-letter screen grids, Vi-style H/J/K/L movement and low-level OS hooks. Windows primary, Linux and macOS experimental. [`MIT OR Apache-2.0`][MIT OR Apache-2.0]
