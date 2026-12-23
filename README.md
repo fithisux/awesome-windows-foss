@@ -184,6 +184,8 @@ CONTRIBUTING.md first.
 
 ## Gaming ##
 
+* [LeanFPS](https://leanfps.com/) - Native Windows utility for measuring frame times and 1% lows in PC games. [`MIT`][MIT]
+
 * [LegendCTL](https://evilhumphrey.github.io/LegendCTL/) - Standalone configurator for supported ZD Ultimate Legend controller settings over local USB-HID; unofficial, not firmware/macros/remapping/virtual-controller software. [MIT]
 
 ## Viewers ##
