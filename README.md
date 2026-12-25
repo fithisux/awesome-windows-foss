@@ -132,6 +132,8 @@ CONTRIBUTING.md first.
 
 * [NetWatch](https://github.com/nks-hub/netwatch) - Portable console tool (.NET Framework 4.8, no install, no admin rights) that pings the NIC, router, internet and VPN tunnel side by side to show where latency comes from, with traceroute and VPN detection. [`MIT`][MIT]
 
+* [Proxy Workbench](https://proxyworkbench.com/) - Free open-source VPN and free proxy app with Windows x64 setup and portable builds, automatic selection of available connections from public lists, target-site checks and export. Public servers are operated by third parties. [`AGPL-3.0-only`][AGPL-3.0-only]
+
 * [RsNetMon](https://www.easycode.cat/English/Sources.htm) - Network monitor showing the TCP/UDP ports. *Source available*
 
 * [FFFTP](https://github.com/ffftp/ffftp) - A F**** Fast FTP client. [BSD-2-Clause]
@@ -210,6 +212,7 @@ Windows. [BSD-2-Clause]
 * A cross-platform list of open-source everyday apps, Windows included, each with its licence. See [there](https://github.com/open-lists/awesome-open-source-apps)
 
 
+[AGPL-3.0-only]: https://spdx.org/licenses/AGPL-3.0-only.html
 [GPL-2.0-only]: https://spdx.org/licenses/GPL-2.0-only.html
 [GPL-2.0-or-later]: https://spdx.org/licenses/GPL-2.0-or-later.html
 [GPL-3.0-only]: https://spdx.org/licenses/GPL-3.0-only.html
