@@ -136,6 +136,8 @@ CONTRIBUTING.md first.
 
 * [FFFTP](https://github.com/ffftp/ffftp) - A F**** Fast FTP client. [BSD-2-Clause]
 
+* [SessionCTRL](https://sessionctrl.pages.dev/) - Offline-first Windows workspace for RDP, SSH, SFTP/SCP and PowerShell sessions, with built-in network and Windows admin tools and an encrypted local password vault. [`MIT`][MIT]
+
 * [WinSCP](https://sourceforge.net/projects/winscp/) - WinSCP is a popular free SFTP and FTP client for Windows, a powerful file manager that will improve your productivity. [GPL-3.0-only]
 
 ## Communications ##
