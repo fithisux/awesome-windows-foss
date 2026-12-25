@@ -78,6 +78,8 @@ CONTRIBUTING.md first.
 
 * [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) - Process and system monitor for Windows 10 and 11 with a WinUI 3 interface on a C++20 core: processes, services, users, startup items, open TCP ports and a 30-day history of CPU and memory. [`MIT`][MIT]
 
+* [OmenDeck](https://omendeck.vercel.app/) - Zero-WinRing0 battery runtime optimizer and control center for AMD and Intel HP OMEN, Victus, and consumer Windows laptops featuring 3-bus dGPU D3cold sleep guard, 8 AC/DC auto rules, interactive 5-point fan curve studio, per-app iGPU lock, S0ix sleep blocker audit, 0x52 MUX switch, 0x2B charge guard, and 4-zone RGB. [`MIT`][MIT]
+
 * [RControlPanel](https://github.com/katahiromz/RControlPanel) - Independent ReactOS Control Panel. [GPL-2.0-only]
 
 * [RingPocket](https://github.com/MaximusStalsky/RingPocket) - Groups desktop shortcuts into radial menus on Windows 11. Hold a group, slide to a shortcut and release to launch it. [`GPL-3.0-only`][GPL-3.0-only]
