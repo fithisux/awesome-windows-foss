@@ -66,7 +66,7 @@ CONTRIBUTING.md first.
 * [Caffeine for Windows](https://caffeine-win.vercel.app) - Tray timer that keeps the PC awake with 5-60 minute presets or an indefinite hold, with auto-reset on activity and reactivation after wake. [`MIT`][MIT]
 * [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with two-letter screen grids, Vi-style H/J/K/L movement and low-level OS hooks. Windows primary, Linux and macOS experimental. [`MIT OR Apache-2.0`][MIT OR Apache-2.0]
 * [Codex Quota Overlay](https://cpys.github.io/codex-quota-overlay/) - Windows desktop overlay and local quota dashboard for Codex, with read-only rate-limit, pace, forecast, history, and activity views. [`MIT`][MIT]
-
+* [Download More SSD](https://github.com/HarshDubey23/download-more-ssd) - A Windows utility that uses built-in compression to reclaim disk space from installed programs, with an undo option. [`MIT`][MIT]
 * [Driver Readiness Inspector](https://github.com/titanfyre/Driver-Readiness-Inspector) - Read-only native Windows driver diagnostics with PnP problem codes, service/filter configuration, cached embedded-signature evidence and local HTML/JSON reports; no added driver. [`MIT`][MIT]
 * [EarTrumpet](https://eartrumpet.app/) - Volume control app for Windows with per-application volume sliders, device routing, and default audio device switching. [`MIT`][MIT]
 * [Flow Launcher](https://www.flowlauncher.com/) - Quick file search and app launcher for Windows with extensible plugin, web search, and system command workflows. [`MIT`][MIT]
