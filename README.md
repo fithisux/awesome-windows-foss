@@ -92,6 +92,8 @@ CONTRIBUTING.md first.
 
 * [System Informer](https://systeminformer.com/) - Native Windows system monitor, process viewer, and resource diagnostics tool with service, handle, and network inspection. [`MIT`][MIT]
 
+* [Voltura Air](https://voltura.se/air/) - Windows 11 tray utility that lets a paired phone control the mouse and keyboard, view the PC screen with sound, and transfer files through a browser. [`MIT`][MIT]
+
 * [Uproot](https://protagonistlabs.app/uproot/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Uninstaller for desktop programs and Store apps, several at a time, that then shows the folders and registry keys left behind ([source code](https://github.com/limburatorul/uproot)). [`MIT`][MIT]
 * [WinDirStat](https://windirstat.net/) - Native Windows disk usage statistics viewer and cleanup tool displaying folder trees, extension lists, and a treemap of drive space. [`GPL-3.0-only`][GPL-3.0-only]
 
