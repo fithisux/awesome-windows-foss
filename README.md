@@ -34,6 +34,8 @@ CONTRIBUTING.md first.
 
 * [Notepad++](https://notepad-plus-plus.org/) - Notepad++ is a free (as in “free speech” and also as in “free beer”) source code editor and Notepad replacement that supports several languages. Running in the MS Windows environment, its use is governed by [GNU General Public License][GPL-2.0-only].
 
+* [Pin](https://sonnik73.github.io/Pin/) - Offline planner and Markdown note editor for Windows x64, with recurring tasks, a daily journal, and a focus timer. Available as an MSI or portable ZIP. [`GPL-3.0-only`][GPL-3.0-only]
+
 * [WinVI](https://winvi.de/en/) - WinVi is a free editor for MS Windows. [GPL-2.0-or-later]
 * [Notepad3](https://github.com/rizonesoft/Notepad3) - Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. 
 
