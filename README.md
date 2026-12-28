@@ -201,6 +201,8 @@ CONTRIBUTING.md first.
 
 * [GIN TONIC AMERICA](https://ardu01.github.io/gin-tonic-america/) - Windows launcher and runtime for playing your own copy of an Xbox Series title, tuned for 12 GB graphics cards. [`GPL-3.0-or-later`][GPL-3.0-or-later]
 
+* [LeanFPS](https://leanfps.com/) - Native Windows utility for measuring frame times and 1% lows in PC games. [`MIT`][MIT]
+
 * [LegendCTL](https://evilhumphrey.github.io/LegendCTL/) - Standalone configurator for supported ZD Ultimate Legend controller settings over local USB-HID; unofficial, not firmware/macros/remapping/virtual-controller software. [MIT]
 
 ## Viewers ##
