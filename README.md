@@ -67,10 +67,13 @@ CONTRIBUTING.md first.
 * [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with two-letter screen grids, Vi-style H/J/K/L movement and low-level OS hooks. Windows primary, Linux and macOS experimental. [`MIT OR Apache-2.0`][MIT OR Apache-2.0]
 * [Codex Quota Overlay](https://cpys.github.io/codex-quota-overlay/) - Windows desktop overlay and local quota dashboard for Codex, with read-only rate-limit, pace, forecast, history, and activity views. [`MIT`][MIT]
 
+* [Disk Labs](https://protagonistlabs.app/disklabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Partition manager that resizes, moves and clones partitions, backs them up to .img, .vhd or .zip, and reads SMART and NVMe health ([source code](https://github.com/limburatorul/disk-labs)). [`MIT`][MIT]
+* [Display Labs](https://protagonistlabs.app/displaylabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Puts windows back where they were after a full-screen game changes the resolution, and lines wallpapers up across mixed monitors ([source code](https://github.com/limburatorul/display-labs)). [`MIT`][MIT]
 * [Driver Readiness Inspector](https://github.com/titanfyre/Driver-Readiness-Inspector) - Read-only native Windows driver diagnostics with PnP problem codes, service/filter configuration, cached embedded-signature evidence and local HTML/JSON reports; no added driver. [`MIT`][MIT]
 * [EarTrumpet](https://eartrumpet.app/) - Volume control app for Windows with per-application volume sliders, device routing, and default audio device switching. [`MIT`][MIT]
 * [Flow Launcher](https://www.flowlauncher.com/) - Quick file search and app launcher for Windows with extensible plugin, web search, and system command workflows. [`MIT`][MIT]
 * [Hatch](https://openhatch.app/) - Windows desktop app for discovering GitHub projects, finding installers and tracking releases. [`MIT`][MIT]
+* [HotkeyScan](https://protagonistlabs.app/hotkeyscan/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Finds which program is holding a key combination, from a kernel probe, Windows' own shortcuts and the hotkeys other apps declare ([source code](https://github.com/limburatorul/hotkeyscan)). [`MIT`][MIT]
 * [LatchLayout](https://github.com/stanczykwyatt/latchlayout) - Configurable hold-trigger workspace launcher for apps, browser profiles, URLs, and display layouts on Windows 11 (preview). [`MIT`][MIT]
 * [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/) - Turns the laptop panel truly off, backlight and all, while the machine keeps running at full speed, so long jobs are not interrupted; any key wakes it without locking the screen. [`MIT`][MIT]
 
@@ -87,6 +90,7 @@ CONTRIBUTING.md first.
 
 * [System Informer](https://systeminformer.com/) - Native Windows system monitor, process viewer, and resource diagnostics tool with service, handle, and network inspection. [`MIT`][MIT]
 
+* [Uproot](https://protagonistlabs.app/uproot/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Uninstaller for desktop programs and Store apps, several at a time, that then shows the folders and registry keys left behind ([source code](https://github.com/limburatorul/uproot)). [`MIT`][MIT]
 * [WinDirStat](https://windirstat.net/) - Native Windows disk usage statistics viewer and cleanup tool displaying folder trees, extension lists, and a treemap of drive space. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [Winmerge](https://winmerge.org/?lang=en) - WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle. [GPL-2.0-or-later]
