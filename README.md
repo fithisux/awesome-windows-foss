@@ -62,15 +62,20 @@ CONTRIBUTING.md first.
 * [AutoHotkey](https://www.autohotkey.com/) - Windows scripting language for desktop automation, custom hotkeys, hotstrings, and GUI/window macros. [`GPL-2.0-or-later`][GPL-2.0-or-later]
 
 * [Awayra](https://awayra.github.io/AWAYRA-WPF/) - Windows break reminder with separate eye and movement timers, optional sounds, and idle-aware scheduling. [`GPL-3.0-only`][GPL-3.0-only]
+* [BudsBar](https://github.com/megatocha/BudsBar) - Windows 11 taskbar widget with the charge of Bluetooth headphones (Galaxy Buds, AirPods, some Google Fast Pair models) and the listening time left, counted from the measured drain of each earbud. [`MIT`][MIT]
 * [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) - Bulk software uninstaller for Windows that detects and removes orphaned leftovers, Windows Store apps, and broken installers cleanly. [`Apache-2.0`][Apache-2.0]
 * [Caffeine for Windows](https://caffeine-win.vercel.app) - Tray timer that keeps the PC awake with 5-60 minute presets or an indefinite hold, with auto-reset on activity and reactivation after wake. [`MIT`][MIT]
 * [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with two-letter screen grids, Vi-style H/J/K/L movement and low-level OS hooks. Windows primary, Linux and macOS experimental. [`MIT OR Apache-2.0`][MIT OR Apache-2.0]
 * [Codex Quota Overlay](https://cpys.github.io/codex-quota-overlay/) - Windows desktop overlay and local quota dashboard for Codex, with read-only rate-limit, pace, forecast, history, and activity views. [`MIT`][MIT]
 * [Download More SSD](https://github.com/HarshDubey23/download-more-ssd) - A Windows utility that uses built-in compression to reclaim disk space from installed programs, with an undo option. [`MIT`][MIT]
+
+* [Disk Labs](https://protagonistlabs.app/disklabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Partition manager that resizes, moves and clones partitions, backs them up to .img, .vhd or .zip, and reads SMART and NVMe health ([source code](https://github.com/limburatorul/disk-labs)). [`MIT`][MIT]
+* [Display Labs](https://protagonistlabs.app/displaylabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Puts windows back where they were after a full-screen game changes the resolution, and lines wallpapers up across mixed monitors ([source code](https://github.com/limburatorul/display-labs)). [`MIT`][MIT]
 * [Driver Readiness Inspector](https://github.com/titanfyre/Driver-Readiness-Inspector) - Read-only native Windows driver diagnostics with PnP problem codes, service/filter configuration, cached embedded-signature evidence and local HTML/JSON reports; no added driver. [`MIT`][MIT]
 * [EarTrumpet](https://eartrumpet.app/) - Volume control app for Windows with per-application volume sliders, device routing, and default audio device switching. [`MIT`][MIT]
 * [Flow Launcher](https://www.flowlauncher.com/) - Quick file search and app launcher for Windows with extensible plugin, web search, and system command workflows. [`MIT`][MIT]
 * [Hatch](https://openhatch.app/) - Windows desktop app for discovering GitHub projects, finding installers and tracking releases. [`MIT`][MIT]
+* [HotkeyScan](https://protagonistlabs.app/hotkeyscan/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Finds which program is holding a key combination, from a kernel probe, Windows' own shortcuts and the hotkeys other apps declare ([source code](https://github.com/limburatorul/hotkeyscan)). [`MIT`][MIT]
 * [LatchLayout](https://github.com/stanczykwyatt/latchlayout) - Configurable hold-trigger workspace launcher for apps, browser profiles, URLs, and display layouts on Windows 11 (preview). [`MIT`][MIT]
 * [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/) - Turns the laptop panel truly off, backlight and all, while the machine keeps running at full speed, so long jobs are not interrupted; any key wakes it without locking the screen. [`MIT`][MIT]
 
@@ -78,15 +83,21 @@ CONTRIBUTING.md first.
 
 * [NKS Task Manager](https://github.com/nks-hub/nks-taskmgr) - Process and system monitor for Windows 10 and 11 with a WinUI 3 interface on a C++20 core: processes, services, users, startup items, open TCP ports and a 30-day history of CPU and memory. [`MIT`][MIT]
 
+* [Nothing](https://navdeesh-official.github.io/Nothing/) - Native .NET 10 WPF desktop AI assistant for Windows 10 and 11 with local llama.cpp GGUF models, a built-in Hugging Face model library, offline Whisper speech, document Q&A, editable Office export, local Stable Diffusion, Computer Use, and a loopback MCP server ([source](https://github.com/Navdeesh-Official/Nothing)). [`MIT`][MIT]
+* [OmenDeck](https://omendeck.vercel.app/) - Zero-WinRing0 battery runtime optimizer and control center for AMD and Intel HP OMEN, Victus, and consumer Windows laptops featuring 3-bus dGPU D3cold sleep guard, 8 AC/DC auto rules, interactive 5-point fan curve studio, per-app iGPU lock, S0ix sleep blocker audit, 0x52 MUX switch, 0x2B charge guard, and 4-zone RGB. [`MIT`][MIT]
+
 * [RControlPanel](https://github.com/katahiromz/RControlPanel) - Independent ReactOS Control Panel. [GPL-2.0-only]
 
 * [RingPocket](https://github.com/MaximusStalsky/RingPocket) - Groups desktop shortcuts into radial menus on Windows 11. Hold a group, slide to a shortcut and release to launch it. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [Rufus](https://rufus.ie/) - Native Windows utility to format and create bootable USB flash drives from ISOs, disk images, and live Linux distributions. [`GPL-3.0-or-later`][GPL-3.0-or-later]
-* [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Free open-source Windows per-app audio routing tool (v2.02) with a visual routing canvas, per-route volume 1%-300%, Windows Link for two PCs on a LAN, and Bluetooth A2DP reception. Lite is the computer-audio version. [`GPL-3.0-only`][GPL-3.0-only]
+* [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Free open-source Windows per-app audio routing tool (v2.10) with a visual routing canvas, audio grouping with linked volume, per-route volume 1%-300%, multi-output sync, Windows Link for two PCs on a LAN, and Bluetooth A2DP reception. Lite is the computer-audio version. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [System Informer](https://systeminformer.com/) - Native Windows system monitor, process viewer, and resource diagnostics tool with service, handle, and network inspection. [`MIT`][MIT]
 
+* [Voltura Air](https://voltura.se/air/) - Windows 11 tray utility that lets a paired phone control the mouse and keyboard, view the PC screen with sound, and transfer files through a browser. [`MIT`][MIT]
+
+* [Uproot](https://protagonistlabs.app/uproot/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Uninstaller for desktop programs and Store apps, several at a time, that then shows the folders and registry keys left behind ([source code](https://github.com/limburatorul/uproot)). [`MIT`][MIT]
 * [WinDirStat](https://windirstat.net/) - Native Windows disk usage statistics viewer and cleanup tool displaying folder trees, extension lists, and a treemap of drive space. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [Winmerge](https://winmerge.org/?lang=en) - WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle. [GPL-2.0-or-later]
@@ -132,9 +143,13 @@ CONTRIBUTING.md first.
 
 * [NetWatch](https://github.com/nks-hub/netwatch) - Portable console tool (.NET Framework 4.8, no install, no admin rights) that pings the NIC, router, internet and VPN tunnel side by side to show where latency comes from, with traceroute and VPN detection. [`MIT`][MIT]
 
+* [Proxy Workbench](https://proxyworkbench.com/) - Free open-source VPN and free proxy app with Windows x64 setup and portable builds, automatic selection of available connections from public lists, target-site checks and export. Public servers are operated by third parties. [`AGPL-3.0-only`][AGPL-3.0-only]
+
 * [RsNetMon](https://www.easycode.cat/English/Sources.htm) - Network monitor showing the TCP/UDP ports. *Source available*
 
 * [FFFTP](https://github.com/ffftp/ffftp) - A F**** Fast FTP client. [BSD-2-Clause]
+
+* [SessionCTRL](https://sessionctrl.pages.dev/) - Offline-first Windows workspace for RDP, SSH, SFTP/SCP and PowerShell sessions, with built-in network and Windows admin tools and an encrypted local password vault. [`MIT`][MIT]
 
 * [WinSCP](https://sourceforge.net/projects/winscp/) - WinSCP is a popular free SFTP and FTP client for Windows, a powerful file manager that will improve your productivity. [GPL-3.0-only]
 
@@ -184,6 +199,8 @@ CONTRIBUTING.md first.
 
 ## Gaming ##
 
+* [GIN TONIC AMERICA](https://ardu01.github.io/gin-tonic-america/) - Windows launcher and runtime for playing your own copy of an Xbox Series title, tuned for 12 GB graphics cards. [`GPL-3.0-or-later`][GPL-3.0-or-later]
+
 * [LegendCTL](https://evilhumphrey.github.io/LegendCTL/) - Standalone configurator for supported ZD Ultimate Legend controller settings over local USB-HID; unofficial, not firmware/macros/remapping/virtual-controller software. [MIT]
 
 ## Viewers ##
@@ -210,6 +227,7 @@ Windows. [BSD-2-Clause]
 * A cross-platform list of open-source everyday apps, Windows included, each with its licence. See [there](https://github.com/open-lists/awesome-open-source-apps)
 
 
+[AGPL-3.0-only]: https://spdx.org/licenses/AGPL-3.0-only.html
 [GPL-2.0-only]: https://spdx.org/licenses/GPL-2.0-only.html
 [GPL-2.0-or-later]: https://spdx.org/licenses/GPL-2.0-or-later.html
 [GPL-3.0-only]: https://spdx.org/licenses/GPL-3.0-only.html
