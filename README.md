@@ -59,6 +59,7 @@ CONTRIBUTING.md first.
 
 * [7-zip](https://www.7-zip.org/) - 7-Zip is a file archiver with a high compression ratio. [LGPL-2.0-only]  **The most of the code is under the GNU LGPL license. Some parts of the code are under the BSD 3-clause License. Also there is unRAR license restriction for some parts of the code.**
 
+* [Archive Labs](https://protagonistlabs.app/archivelabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Archive manager built on 7-Zip that opens 7z, ZIP, RAR, TAR and ISO, makes 7z, ZIP and TAR with AES-256 passwords for 7z and ZIP, and lets files be dragged in and out ([source code](https://github.com/limburatorul/archive-labs)). [`MIT`][MIT]
 * [AutoHotkey](https://www.autohotkey.com/) - Windows scripting language for desktop automation, custom hotkeys, hotstrings, and GUI/window macros. [`GPL-2.0-or-later`][GPL-2.0-or-later]
 
 * [Awayra](https://awayra.github.io/AWAYRA-WPF/) - Windows break reminder with separate eye and movement timers, optional sounds, and idle-aware scheduling. [`GPL-3.0-only`][GPL-3.0-only]
@@ -69,6 +70,7 @@ CONTRIBUTING.md first.
 * [Codex Quota Overlay](https://cpys.github.io/codex-quota-overlay/) - Windows desktop overlay and local quota dashboard for Codex, with read-only rate-limit, pace, forecast, history, and activity views. [`MIT`][MIT]
 * [Download More SSD](https://github.com/HarshDubey23/download-more-ssd) - A Windows utility that uses built-in compression to reclaim disk space from installed programs, with an undo option. [`MIT`][MIT]
 
+* [Desk Labs](https://protagonistlabs.app/desklabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - 3D desktop in the spirit of BumpTop: icons with physics that can be thrown, stacked in piles and pinned to the walls ([source code](https://github.com/limburatorul/desk-labs)). [`Apache-2.0`][Apache-2.0]
 * [Disk Labs](https://protagonistlabs.app/disklabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Partition manager that resizes, moves and clones partitions, backs them up to .img, .vhd or .zip, and reads SMART and NVMe health ([source code](https://github.com/limburatorul/disk-labs)). [`MIT`][MIT]
 * [Display Labs](https://protagonistlabs.app/displaylabs/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Puts windows back where they were after a full-screen game changes the resolution, and lines wallpapers up across mixed monitors ([source code](https://github.com/limburatorul/display-labs)). [`MIT`][MIT]
 * [Driver Readiness Inspector](https://github.com/titanfyre/Driver-Readiness-Inspector) - Read-only native Windows driver diagnostics with PnP problem codes, service/filter configuration, cached embedded-signature evidence and local HTML/JSON reports; no added driver. [`MIT`][MIT]
