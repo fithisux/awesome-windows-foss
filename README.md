@@ -142,6 +142,8 @@ CONTRIBUTING.md first.
 
 * [Browser Control SDK](https://github.com/TitanCSA/Browser-Control-SDK) - Native Windows browser with local SDK/MCP automation, persistent profiles and structured page observations; requires Microsoft WebView2 Runtime. [`MIT`][MIT]
 
+* [NetSpeed Monitor](https://github.com/veerahulverma/NetSpeedMonitor) - Live upload and download speed on the Windows taskbar, with a speed test for each connection and automatic switching when one goes down. [`MIT`][MIT]
+
 * [NetWatch](https://github.com/nks-hub/netwatch) - Portable console tool (.NET Framework 4.8, no install, no admin rights) that pings the NIC, router, internet and VPN tunnel side by side to show where latency comes from, with traceroute and VPN detection. [`MIT`][MIT]
 
 * [Proxy Workbench](https://proxyworkbench.com/) - Free open-source VPN and free proxy app with Windows x64 setup and portable builds, automatic selection of available connections from public lists, target-site checks and export. Public servers are operated by third parties. [`AGPL-3.0-only`][AGPL-3.0-only]
