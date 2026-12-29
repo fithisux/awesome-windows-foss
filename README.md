@@ -176,6 +176,8 @@ CONTRIBUTING.md first.
 
 * [Mechvibes X](https://github.com/FytikProdd/mechvibes-x) - Play mechanical keyboard sounds as you type with 3D Spatial Audio and pitch/volume randomization. [`MIT`][MIT]
 
+* [MicDrop](https://maskarauder.com/micdrop/) - Lets up to four people listen to one Windows 11 PC over Wi-Fi using their own phones and headphones. The Windows host and Android developer APK are free. The phone apps on Google Play and the App Store are paid. [`MPL-2.0`][MPL-2.0]
+
 * [MPC-BE](https://sourceforge.net/projects/mpcbe/) - BE is a free and open source audio and video player for Windows. [GPL-3.0-only]
 
 * [MPC-HC](https://mpc-hc.org/) - An extremely light-weight, open source media player for Windows. [GPL-3.0-only]
