@@ -174,6 +174,8 @@ CONTRIBUTING.md first.
 
 * [LionSnake Modeller](http://evilsnack.byethost22.com/lionsnake.htm?i=1) - This modeler is designed for creating posable subdivision surface models for use with the Persistence of Vision Ray Tracer, but you can also use it for editing Alias/Wavefront mesh files. *Source available*
 
+* [Live Recorder Studio](https://studio.ianlab.net.eu.org/) - Windows app that previews and records TikTok LIVE streams to local MP4s, with auto-record and trimming. [`MIT`][MIT]
+
 * [Mechvibes X](https://github.com/FytikProdd/mechvibes-x) - Play mechanical keyboard sounds as you type with 3D Spatial Audio and pitch/volume randomization. [`MIT`][MIT]
 
 * [MPC-BE](https://sourceforge.net/projects/mpcbe/) - BE is a free and open source audio and video player for Windows. [GPL-3.0-only]
