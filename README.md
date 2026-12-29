@@ -99,6 +99,7 @@ CONTRIBUTING.md first.
 * [Voltura Air](https://voltura.se/air/) - Windows 11 tray utility that lets a paired phone control the mouse and keyboard, view the PC screen with sound, and transfer files through a browser. [`MIT`][MIT]
 
 * [Uproot](https://protagonistlabs.app/uproot/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Uninstaller for desktop programs and Store apps, several at a time, that then shows the folders and registry keys left behind ([source code](https://github.com/limburatorul/uproot)). [`MIT`][MIT]
+* [Voltura WeekNumber](https://weeknumber.voltura.se/) - Displays the week number beside the Windows clock and opens a compact calendar with support for ISO 8601 and custom week rules. [`MIT`][MIT]
 * [WinDirStat](https://windirstat.net/) - Native Windows disk usage statistics viewer and cleanup tool displaying folder trees, extension lists, and a treemap of drive space. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [Winmerge](https://winmerge.org/?lang=en) - WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle. [GPL-2.0-or-later]
@@ -152,6 +153,8 @@ CONTRIBUTING.md first.
 
 * [SessionCTRL](https://sessionctrl.pages.dev/) - Offline-first Windows workspace for RDP, SSH, SFTP/SCP and PowerShell sessions, with built-in network and Windows admin tools and an encrypted local password vault. [`MIT`][MIT]
 
+* [Voltura NetOn](https://neton.voltura.se/) - Enables or disables network adapters from the Windows system tray with one click. [`MIT`][MIT]
+
 * [WinSCP](https://sourceforge.net/projects/winscp/) - WinSCP is a popular free SFTP and FTP client for Windows, a powerful file manager that will improve your productivity. [GPL-3.0-only]
 
 ## Communications ##
@@ -197,6 +200,8 @@ CONTRIBUTING.md first.
 * [StereoKeeper](https://github.com/Avazbek22/StereoKeeper) - Tray app that fixes bad Bluetooth headphone sound on Windows. When Call of Duty, Discord or OBS turns on the headset mic, the sound drops to low-quality mono like a phone call; StereoKeeper brings back stereo in one click and can keep your headphones in stereo. [`MIT`][MIT]
 
 * [VirtualDub](https://www.virtualdub.org/) - VirtualDub is a video capture/processing utility for 32-bit and 64-bit Windows platforms. [GPL-2.0-only]
+
+* [Voltura Worlds](https://worlds.voltura.se/) - Animated wallpapers for Windows 11 with independent scenes for each monitor and optional effects that react to audio. [`MIT`][MIT]
 
 ## Gaming ##
 
