@@ -121,6 +121,9 @@ CONTRIBUTING.md first.
 * [PowerToys](https://github.com/microsoft/PowerToys) - Windows system utilities to maximize productivity [MIT]
 * [Wingetix](https://github.com/joselyky/Wingetix) - Visual control panel and GUI for Microsoft WinGet with 1-click bulk updates, deep uninstaller, and storage cleaner. [GPL-3.0-only][GPL-3.0-only]
 
+* [ZYZHeartbeat](https://github.com/youzhi1701/ZYZHeartbeat) - Native C++ Windows x64 taskbar system monitor for CPU, GPU, memory, disk, network and temperature. [No license specified]
+
+
 ## FileManagers ##
 
 * [Cubic Explorer](https://github.com/You4eea/CubicExplorer-org-code) - The code is copyright the original developer Marko Savolainen. A binary exists in Portable Apps Platform.
