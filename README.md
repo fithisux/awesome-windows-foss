@@ -156,6 +156,7 @@ CONTRIBUTING.md first.
 
 ## Communications ##
 
+* [Alook](https://alook.ai/ai-team-chat) - Open-source (Apache-2.0) multiplayer AI team chat desktop app for Windows, macOS & Linux with unlimited members, zero per-seat fees, and local coding agent support ([GitHub](https://github.com/alookai/alook)).
 * [Miranda-NG](https://github.com/miranda-ng/miranda-ng) - Miranda NG: Next Generation of Miranda IM. [GPL-2.0-only]
 
 * [Eudora-Win](https://computerhistory.org/blog/the-eudora-email-client-source-code/) - Email client. [BSD-Like](https://computerhistory.org/blogs/the-eudora-email-client-source-code-license-agreement/). 
