@@ -186,6 +186,8 @@ CONTRIBUTING.md first.
 
 * [PhotoCraft](https://github.com/storytold/photocraft) - Pure Rust desktop photo editor for Windows with lossless rotation, flipping, cropping, and canvas controls. [`MIT`][MIT]
 
+* [QingKuang](https://qingkuang.nerionx.com/en/) - Windows x64 screenshot utility that pins a selection above other windows, extracts text locally or records the selected area as MP4 or GIF. [`MIT`][MIT]
+
 * [Riplox](https://xniperbuilds.com/riplox-desktop/) - Riplox is a video downloader for Windows that can also take links shared from your phone. [GPL-3.0-only]
 
 * [ScreenToGif](https://www.screentogif.com/) - Screen, webcam, and sketchboard recorder with an integrated frame-by-frame editor to export to animated GIF, APNG, and video. [`MS-PL`][MS-PL]
