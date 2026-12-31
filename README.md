@@ -164,6 +164,8 @@ CONTRIBUTING.md first.
 
 * [AI Dictation](https://aidictation.com/) - Voice-to-text app for Windows with a configurable global shortcut, offline recognition, and optional cloud transcription and cleanup. [`MIT`][MIT]
 
+* [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Extracts 192 kbps MP3 audio from videos on Windows 10/11 x64, with batch processing and an optional trim-before-extract editor. [`MIT`][MIT]
+
 * [Billy](https://github.com/zQueal/Billy) - A fast no-nonsense music player. [FSA]
 
 * [Camstudio V2](https://camstudio.org/) - CamStudio is a desktop software for Windows computers that can record all on-screen video and audio activity. [GPL-2.0-or-later]
