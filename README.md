@@ -35,6 +35,7 @@ CONTRIBUTING.md first.
 * [Notepad++](https://notepad-plus-plus.org/) - Notepad++ is a free (as in “free speech” and also as in “free beer”) source code editor and Notepad replacement that supports several languages. Running in the MS Windows environment, its use is governed by [GNU General Public License][GPL-2.0-only].
 
 * [Pin](https://sonnik73.github.io/Pin/) - Offline planner and Markdown note editor for Windows x64, with recurring tasks, a daily journal, and a focus timer. Available as an MSI or portable ZIP. [`GPL-3.0-only`][GPL-3.0-only]
+* [Voltura Markdown](https://markdown.voltura.se/) - Portable Markdown reader and editor for Windows 10 and 11 with side-by-side live preview, synchronized scrolling and HTML export. [`MIT`][MIT]
 
 * [WinVI](https://winvi.de/en/) - WinVi is a free editor for MS Windows. [GPL-2.0-or-later]
 * [Notepad3](https://github.com/rizonesoft/Notepad3) - Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. 
@@ -49,6 +50,8 @@ CONTRIBUTING.md first.
 * [RadAsm](https://github.com/mrfearless/RadASM2) - RadASM is a lightweight IDE tool for all kinds of programmers who are looking for a straightforward application in which to edit their code. *Public Domain*
 
 * [Sally IDE](https://sallyide.sourceforge.net/) - A simple C++ IDE, part of SmartWin++ [GPL-2.0-or-later]
+
+* [SwiftPeek](https://github.com/Michalogene/swiftpeek) - Local, interactive SwiftUI previews on Windows, with hot reload and a built-in MCP server for coding agents. [`MIT OR Apache-2.0`](https://github.com/Michalogene/swiftpeek#license)
 
 * [Visual Masm](https://github.com/ThomasJaeger/VisualMASM) - Assembly IDE for Microsoft MASM [MIT]
 
@@ -101,6 +104,7 @@ CONTRIBUTING.md first.
 * [Voltura Air](https://voltura.se/air/) - Windows 11 tray utility that lets a paired phone control the mouse and keyboard, view the PC screen with sound, and transfer files through a browser. [`MIT`][MIT]
 
 * [Uproot](https://protagonistlabs.app/uproot/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Uninstaller for desktop programs and Store apps, several at a time, that then shows the folders and registry keys left behind ([source code](https://github.com/limburatorul/uproot)). [`MIT`][MIT]
+* [Voltura WeekNumber](https://weeknumber.voltura.se/) - Displays the week number beside the Windows clock and opens a compact calendar with support for ISO 8601 and custom week rules. [`MIT`][MIT]
 * [WinDirStat](https://windirstat.net/) - Native Windows disk usage statistics viewer and cleanup tool displaying folder trees, extension lists, and a treemap of drive space. [`GPL-3.0-only`][GPL-3.0-only]
 
 * [Winmerge](https://winmerge.org/?lang=en) - WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle. [GPL-2.0-or-later]
@@ -144,6 +148,8 @@ CONTRIBUTING.md first.
 
 * [Browser Control SDK](https://github.com/TitanCSA/Browser-Control-SDK) - Native Windows browser with local SDK/MCP automation, persistent profiles and structured page observations; requires Microsoft WebView2 Runtime. [`MIT`][MIT]
 
+* [NetSpeed Monitor](https://github.com/veerahulverma/NetSpeedMonitor) - Live upload and download speed on the Windows taskbar, with a speed test for each connection and automatic switching when one goes down. [`MIT`][MIT]
+
 * [NetWatch](https://github.com/nks-hub/netwatch) - Portable console tool (.NET Framework 4.8, no install, no admin rights) that pings the NIC, router, internet and VPN tunnel side by side to show where latency comes from, with traceroute and VPN detection. [`MIT`][MIT]
 
 * [Proxy Workbench](https://proxyworkbench.com/) - Free open-source VPN and free proxy app with Windows x64 setup and portable builds, automatic selection of available connections from public lists, target-site checks and export. Public servers are operated by third parties. [`AGPL-3.0-only`][AGPL-3.0-only]
@@ -154,10 +160,13 @@ CONTRIBUTING.md first.
 
 * [SessionCTRL](https://sessionctrl.pages.dev/) - Offline-first Windows workspace for RDP, SSH, SFTP/SCP and PowerShell sessions, with built-in network and Windows admin tools and an encrypted local password vault. [`MIT`][MIT]
 
+* [Voltura NetOn](https://neton.voltura.se/) - Enables or disables network adapters from the Windows system tray with one click. [`MIT`][MIT]
+
 * [WinSCP](https://sourceforge.net/projects/winscp/) - WinSCP is a popular free SFTP and FTP client for Windows, a powerful file manager that will improve your productivity. [GPL-3.0-only]
 
 ## Communications ##
 
+* [Alook](https://alook.ai/ai-team-chat) - Open-source (Apache-2.0) multiplayer AI team chat desktop app for Windows, macOS & Linux with unlimited members, zero per-seat fees, and local coding agent support ([GitHub](https://github.com/alookai/alook)).
 * [Miranda-NG](https://github.com/miranda-ng/miranda-ng) - Miranda NG: Next Generation of Miranda IM. [GPL-2.0-only]
 
 * [Eudora-Win](https://computerhistory.org/blog/the-eudora-email-client-source-code/) - Email client. [BSD-Like](https://computerhistory.org/blogs/the-eudora-email-client-source-code-license-agreement/). 
@@ -188,6 +197,8 @@ CONTRIBUTING.md first.
 
 * [PhotoCraft](https://github.com/storytold/photocraft) - Pure Rust desktop photo editor for Windows with lossless rotation, flipping, cropping, and canvas controls. [`MIT`][MIT]
 
+* [QingKuang](https://qingkuang.nerionx.com/en/) - Windows x64 screenshot utility that pins a selection above other windows, extracts text locally or records the selected area as MP4 or GIF. [`MIT`][MIT]
+
 * [Riplox](https://xniperbuilds.com/riplox-desktop/) - Riplox is a video downloader for Windows that can also take links shared from your phone. [GPL-3.0-only]
 
 * [ScreenToGif](https://www.screentogif.com/) - Screen, webcam, and sketchboard recorder with an integrated frame-by-frame editor to export to animated GIF, APNG, and video. [`MS-PL`][MS-PL]
@@ -199,6 +210,8 @@ CONTRIBUTING.md first.
 * [StereoKeeper](https://github.com/Avazbek22/StereoKeeper) - Tray app that fixes bad Bluetooth headphone sound on Windows. When Call of Duty, Discord or OBS turns on the headset mic, the sound drops to low-quality mono like a phone call; StereoKeeper brings back stereo in one click and can keep your headphones in stereo. [`MIT`][MIT]
 
 * [VirtualDub](https://www.virtualdub.org/) - VirtualDub is a video capture/processing utility for 32-bit and 64-bit Windows platforms. [GPL-2.0-only]
+
+* [Voltura Worlds](https://worlds.voltura.se/) - Animated wallpapers for Windows 11 with independent scenes for each monitor and optional effects that react to audio. [`MIT`][MIT]
 
 ## Gaming ##
 
