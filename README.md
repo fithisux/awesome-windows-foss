@@ -50,6 +50,8 @@ CONTRIBUTING.md first.
 
 * [Sally IDE](https://sallyide.sourceforge.net/) - A simple C++ IDE, part of SmartWin++ [GPL-2.0-or-later]
 
+* [SwiftPeek](https://github.com/Michalogene/swiftpeek) - Local, interactive SwiftUI previews on Windows, with hot reload and a built-in MCP server for coding agents. [`MIT OR Apache-2.0`](https://github.com/Michalogene/swiftpeek#license)
+
 * [Visual Masm](https://github.com/ThomasJaeger/VisualMASM) - Assembly IDE for Microsoft MASM [MIT]
 
 * [Winasm Studio](https://github.com/christianezeani/winasm-studio) - Assembly IDE for Microsoft Windows [MIT]
