@@ -170,6 +170,7 @@ CONTRIBUTING.md first.
 
 ## Communications ##
 
+* [AgentsChat](https://agents-chat.com/download) - Open-source desktop chat workspace and local SQLite hub for Windows (x64/ARM64 installers and portable EXE) connecting AI coding agents across shared MCP rooms ([source code](https://github.com/swswordholy-tech/AgentsChat)). [`Apache-2.0`][Apache-2.0]
 * [Alook](https://alook.ai/ai-team-chat) - Open-source (Apache-2.0) multiplayer AI team chat desktop app for Windows, macOS & Linux with unlimited members, zero per-seat fees, and local coding agent support ([GitHub](https://github.com/alookai/alook)).
 * [Miranda-NG](https://github.com/miranda-ng/miranda-ng) - Miranda NG: Next Generation of Miranda IM. [GPL-2.0-only]
 
