@@ -221,6 +221,8 @@ CONTRIBUTING.md first.
 
 * [Voltura Worlds](https://worlds.voltura.se/) - Animated wallpapers for Windows 11 with independent scenes for each monitor and optional effects that react to audio. [`MIT`][MIT]
 
+* [winshotx](https://winshotx.com) - Region screenshots, GIF and MP4 screen recording with an editor that trims, annotates and covers personal data. No account, no telemetry. [`MIT`][MIT]
+
 ## Gaming ##
 
 * [GIN TONIC AMERICA](https://ardu01.github.io/gin-tonic-america/) - Windows launcher and runtime for playing your own copy of an Xbox Series title, tuned for 12 GB graphics cards. [`GPL-3.0-or-later`][GPL-3.0-or-later]
