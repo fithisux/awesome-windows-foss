@@ -105,6 +105,8 @@ CONTRIBUTING.md first.
 
 * [Taskbar Groups Fluent](https://tbgf.munito.dev) - Groups apps, folders and Microsoft Store apps into a single taskbar button that opens a panel with all of them. [`MIT`][MIT]
 
+* [Volt](https://tort1k558.github.io/volt/) - Windows 11 diagnostics in beta: looks for the cause of game stutters, blue screens, heat and a slow PC, shows sensors and recovers deleted files. [`MPL-2.0`][MPL-2.0]
+
 * [Voltura Air](https://voltura.se/air/) - Windows 11 tray utility that lets a paired phone control the mouse and keyboard, view the PC screen with sound, and transfer files through a browser. [`MIT`][MIT]
 
 * [Uproot](https://protagonistlabs.app/uproot/?utm_source=awesome-windows-foss&utm_medium=listing&utm_campaign=growth-2026-12) - Uninstaller for desktop programs and Store apps, several at a time, that then shows the folders and registry keys left behind ([source code](https://github.com/limburatorul/uproot)). [`MIT`][MIT]
